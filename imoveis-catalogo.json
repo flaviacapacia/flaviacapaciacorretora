@@ -1,5 +1,24 @@
 [
   {
+    "codigo": "V517",
+    "titulo": "Apartamento à Venda com 1 dormitório em Coqueiros Florianópolis",
+    "tipo": "Apartamento",
+    "cidade": "Florianópolis",
+    "bairro": "Coqueiros",
+    "quartos": 1,
+    "suites": 1,
+    "vagas": 1,
+    "banheiros": 2,
+    "preco": 750000,
+    "precoTexto": "R$ 750.000,00",
+    "publicarNoIndex": true,
+    "url": "v517-apartamento-a-venda-com-1-dormitorio-em-coqueiros-florianopolis.html",
+    "imagem": "/img/v517/capa-1-apartamento-coqueiros-1-suite-1-lavabo (24).jpg",
+    "tag": "Apartamento",
+    "destaque": "Churrasqueira a carvão\nPiscina\nandar alto",
+    "descricao": "Apartamento em andar alto, com vista livre, bem iluminado e excelente posição solar, com sol da O condomínio oferece segurança e lazer para toda a família, com vigilância 24 horas, piscina, Localização privilegiada na Orla de Coqueiros, via gastronomica, mercados, espaços para caminhadas e lazer. Agende uma visita e venha conhecer!"
+  },
+  {
     "codigo": "V516",
     "titulo": "Novo Campeche Spot III: cotas a 30 m da praia | Seazone",
     "tipo": "Lançamento",
