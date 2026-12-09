@@ -517,46 +517,6 @@
 }
 </style>
 
-
-<style id="fix-lancamentos-blog">
-/* Não aplicar carrossel de imóveis em lançamentos/blog */
-.lancamentos-section .carousel-wrap,
-.blog-section .carousel-wrap { display: contents; }
-.lancamentos-grid {
-  display: grid !important;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 28px;
-  overflow: visible !important;
-}
-.blog-posts {
-  display: grid !important;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 28px;
-  overflow: visible !important;
-}
-@media (max-width: 900px) {
-  .lancamentos-grid,
-  .blog-posts {
-    grid-template-columns: 1fr !important;
-  }
-  /* setas originais de avaliações: ok esconder no mobile se forem decorativas */
-  .avaliacoes-arrow { display: none !important; }
-}
-@media (min-width: 901px) {
-  .lancamentos-grid,
-  .blog-posts {
-    grid-template-columns: repeat(3, 1fr) !important;
-  }
-}
-/* Hero fallback se webp falhar */
-.hero-image-section {
-  background-color: #1a1510 !important;
-  background-image: url('img/capasite.webp') !important;
-  background-position: center !important;
-  background-size: cover !important;
-  background-repeat: no-repeat !important;
-}
-</style>
 </head>
 <body>
 
@@ -602,10 +562,9 @@
 </div>
 </header>
 <!-- ========== HERO ========== -->
-<section class="hero-image-section" style="position:relative;min-height:480px;background:#1a1510 url('img/capasite.webp') center/cover no-repeat;display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;">
-<div style="position:absolute;inset:0;background:rgba(20,16,12,0.45);pointer-events:none;"></div>
-<div class="hero-image-content" style="position:relative;z-index:1;max-width:1200px;padding:0 20px;width:100%;">
-<h1>Encontre o seu imóvel em Florianópolis</h1>
+<section class="hero-image-section">
+<div class="hero-image-content">
+<h1>Encontre o seu imóvel na Grande Florianópolis</h1>
 <div class="hero-tabs" role="group" aria-label="Tipo de imóvel">
 <button class="hero-tab active" data-negocio="venda" type="button">Prontos</button>
 <button class="hero-tab" data-negocio="lancamento" type="button">Lançamentos</button>
@@ -706,30 +665,6 @@
 </nav>
 <div id="atalho-bairro-filtro" hidden style="margin:0 0 24px"></div>
 
-
-
-<!-- Destaque Spot Campeche -->
-<article class="spot-destaque" id="destaque-spot" style="display:grid;grid-template-columns:1.1fr 1fr;gap:0;margin:0 0 36px;border-radius:16px;overflow:hidden;box-shadow:0 8px 28px rgba(176,141,87,0.18);background:#fff;border:1px solid #e8e0d5;">
-  <a href="v516-novo-campeche-spot-iii-cotas-a-30-m-da-praia-seazone.html" style="display:block;min-height:240px;">
-    <img src="img/v516/apartamento-spot-campeche-seasone (1).jpeg" alt="Novo Campeche Spot III — cotas a 30 m da praia" style="width:100%;height:100%;object-fit:cover;min-height:240px;display:block;" loading="lazy" onerror="this.style.background='#f3efe8'"/>
-  </a>
-  <div style="padding:28px 26px;display:flex;flex-direction:column;justify-content:center;gap:10px;">
-    <span style="display:inline-block;align-self:flex-start;background:#e8c066;color:#222;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:5px 12px;border-radius:999px;">Destaque · Short stay</span>
-    <h2 style="font-family:'Playfair Display',serif;font-size:1.45rem;color:#222;margin:0;line-height:1.3;">Novo Campeche Spot III</h2>
-    <p style="margin:0;color:#80643b;font-weight:600;font-size:14px;">Cotas a 30 m da praia · Seazone · Código V516</p>
-    <p style="margin:0;color:#555;font-size:14px;line-height:1.55;">Studio pensado para temporada no Campeche: use quando quiser e gere renda no restante do tempo, com gestão profissional.</p>
-    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:8px;">
-      <a href="v516-novo-campeche-spot-iii-cotas-a-30-m-da-praia-seazone.html" class="btn-details" style="display:inline-flex;padding:11px 18px;border-radius:999px;background:#b08d57;color:#fff;font-weight:700;text-decoration:none;">Ver Spot</a>
-      <a href="https://wa.me/5548999600601?text=Tenho%20interesse%20no%20Spot%20Campeche%20V516" class="btn-whats" style="display:inline-flex;padding:11px 18px;border-radius:999px;background:#25d366;color:#fff;font-weight:700;text-decoration:none;" target="_blank" rel="noopener">WhatsApp</a>
-    </div>
-  </div>
-</article>
-<style>
-@media (max-width: 768px) {
-  .spot-destaque { grid-template-columns: 1fr !important; }
-  .spot-destaque img { min-height: 200px !important; max-height: 220px; }
-}
-</style>
 
 <div class="properties-grid properties-grid--3" id="grid-destaques">
 <article data-negocio="venda" id="card-V519" class="property-card" data-cidade="Florianópolis" data-bairro="Carianos" data-quartos="3" data-preco="1190000" data-codigo="V519">
@@ -896,92 +831,6 @@
 </article>
 </div>
 
-
-
-
-
-
-
-
-
-
-
-<section class="bairro-strip" id="faixa-sul">
-  <div class="bairro-strip-header">
-    <h2>Sul da Ilha</h2>
-    <a href="imoveis-em-florianopolis.html">Ver imóveis em Florianópolis →</a>
-  </div>
-  <div class="properties-grid properties-grid--3">
-
-<article id="card-V516" class="property-card" data-cidade="Florianópolis" data-bairro="Campeche" data-tipo="Studio" data-negocio="lancamento" data-quartos="1" data-preco="350000" data-codigo="V516">
-  <span class="property-tag">Campeche · Spot</span>
-  <img src="img/v516/apartamento-spot-campeche-seasone (1).jpeg" alt="Spot Campeche V516" class="property-image" loading="lazy" width="400" height="230"/>
-  <div class="property-details">
-    <div class="property-type">Studio · Short stay</div>
-    <h3 class="property-title">Novo Campeche Spot III — cotas a 30 m da praia</h3>
-    <div class="property-location">Campeche - Florianópolis/SC</div>
-    <div class="property-features">
-      <div class="feature-item"><strong>1</strong> Quarto</div>
-      <div class="feature-item"><strong>1</strong> Banheiro</div>
-    </div>
-    <div class="property-price">Consulte valores</div>
-    <div class="property-code">Código: V516</div>
-    <div class="property-actions">
-      <a href="v516-novo-campeche-spot-iii-cotas-a-30-m-da-praia-seazone.html" class="btn-details">Ver Detalhes</a>
-      <a href="https://wa.me/5548999600601?text=Tenho%20interesse%20no%20im%C3%B3vel%20c%C3%B3digo%20V516" class="btn-whats" target="_blank" rel="noopener">WhatsApp</a>
-    </div>
-  </div>
-</article>
-<article data-negocio="venda" id="card-V519" class="property-card" data-cidade="Florianópolis" data-bairro="Carianos" data-quartos="3" data-preco="1190000" data-codigo="V519">
-  <span class="property-tag">Carianos</span>
-  <img src="/img/v519/casa-carianos-3quartos-2-suites (1).jpeg" class="property-image" alt="Apartamento Carianos" loading="lazy" decoding="async" width="400" height="230">
-  <div class="property-details">
-    <div class="property-type">Apartamento</div>
-    <h3 class="property-title">Casa à venda com 3 dormitórios no Carianos em Florianópolis</h3>
-    <div class="property-location">Carianos - Florianópolis/SC</div>
-    <div class="property-features">
-      <div class="feature-item"><strong>3</strong> Quartos</div>
-      <div class="feature-item"><strong>2</strong> Suites</div>
-      <div class="feature-item"><strong>3</strong> Banheiros</div>
-      <div class="feature-item"><strong>1</strong> Vaga</div>
-    </div>
-    <div class="property-price">R$ 1.190.000,00</div>
-    <div class="property-code">Codigo: V519</div>
-    <div class="property-actions">
-      <a href="v519-casa-a-venda-com-3-dormitorios-no-carianos-em-florianopolis.html" class="btn-details">Ver Detalhes</a>
-      <a href="https://wa.me/5548999600601?text=Tenho%20interesse%20no%20Apartamento%20no%20Carianos%20-%20C%C3%B3digo%3A%20V519" class="btn-whats" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
-      <button type="button" class="btn-icon btn-compartilhar" data-share-url="https://www.flaviacapaciacorretora.com/v519-casa-a-venda-com-3-dormitorios-no-carianos-em-florianopolis.html" data-share-title="Casa à venda com 3 dormitórios no Carianos em Florianópolis" aria-label="Compartilhar" title="Compartilhar">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
-      </button>
-      <button type="button" class="btn-icon btn-favorito" data-codigo="V519" aria-label="Favoritar" title="Salvar nos favoritos">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
-      </button>
-    </div>
-  </div>
-</article>
-<article class="property-card" data-bairro="Saco dos Limões" data-cidade="Florianópolis" data-codigo="v465" data-negocio="venda" data-preco="1690000" data-quartos="2" data-tipo="Apartamento" id="card-v465">
-<span class="property-tag">Novo</span>
-<img alt="Apartamento Saco dos Limões" class="property-image" decoding="async" height="230" loading="lazy" src="img/v465/sala.jpeg" width="400"/>
-<div class="property-details">
-<div class="property-type">Apartamento</div>
-<h3 class="property-title">Apartamento no Saco dos Limões</h3>
-<div class="property-location">Sul da Ilha - Florianópolis/SC</div>
-<div class="property-features">
-<div class="feature-item"><strong>2</strong> Quartos</div>
-<div class="feature-item"><strong>2</strong> Suítes</div>
-<div class="feature-item"><strong>1</strong> Vaga</div>
-</div>
-<div class="property-price">R$ 1.690.000,00</div>
-<div class="property-code">Código: V465</div>
-<div class="property-actions">
-<a class="btn-details" href="v465-apartamento-venda-02-suites-sacada-saco-dos-limoes-em-florianopolis.html">Ver Detalhes</a>
-<a aria-label="WhatsApp" class="btn-whats" href="https://wa.me/5548999600601?text=Tenho%20interesse%20no%20apartamento%20no%20Saco%20dos%20Lim%C3%B5es%20-%20C%C3%B3digo%3A%20V465" rel="noopener" target="_blank">WhatsApp</a>
-<button aria-label="Compartilhar" class="btn-icon btn-compartilhar" data-share-title="Apartamento no Saco dos Limões" data-share-url="https://www.flaviacapaciacorretora.com/v465-apartamento-venda-02-suites-sacada-saco-dos-limoes-em-florianopolis.html" title="Compartilhar" type="button"><svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"></line><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"></line></svg></button>
-<button aria-label="Favoritar" class="btn-icon btn-favorito" data-codigo="v465" title="Salvar nos favoritos" type="button"><svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></button>
-</div>
-</div>
-</article></div>
-</section>
 <section class="bairro-strip" id="faixa-centro">
   <div class="bairro-strip-header">
     <h2>Centro de Florianópolis</h2>
@@ -1069,6 +918,7 @@
   </div>
 </article></div>
 </section>
+
 <section class="bairro-strip" id="faixa-kobrasol">
   <div class="bairro-strip-header">
     <h2>Kobrasol — São José</h2>
@@ -1156,6 +1006,7 @@
   </div>
 </article></div>
 </section>
+
 <section class="bairro-strip" id="faixa-estreito">
   <div class="bairro-strip-header">
     <h2>Estreito — Florianópolis</h2>
@@ -1216,6 +1067,7 @@
   </div>
 </article></div>
 </section>
+
 <section class="bairro-strip" id="faixa-campinas">
   <div class="bairro-strip-header">
     <h2>Campinas — São José</h2>
@@ -1303,6 +1155,63 @@
 </div>
 </article></div>
 </section>
+
+<section class="bairro-strip" id="faixa-sul">
+  <div class="bairro-strip-header">
+    <h2>Sul da Ilha</h2>
+    <a href="imoveis-em-florianopolis.html">Ver imóveis em Florianópolis →</a>
+  </div>
+  <div class="properties-grid properties-grid--3"><article data-negocio="venda" id="card-V519" class="property-card" data-cidade="Florianópolis" data-bairro="Carianos" data-quartos="3" data-preco="1190000" data-codigo="V519">
+  <span class="property-tag">Carianos</span>
+  <img src="/img/v519/casa-carianos-3quartos-2-suites (1).jpeg" class="property-image" alt="Apartamento Carianos" loading="lazy" decoding="async" width="400" height="230">
+  <div class="property-details">
+    <div class="property-type">Apartamento</div>
+    <h3 class="property-title">Casa à venda com 3 dormitórios no Carianos em Florianópolis</h3>
+    <div class="property-location">Carianos - Florianópolis/SC</div>
+    <div class="property-features">
+      <div class="feature-item"><strong>3</strong> Quartos</div>
+      <div class="feature-item"><strong>2</strong> Suites</div>
+      <div class="feature-item"><strong>3</strong> Banheiros</div>
+      <div class="feature-item"><strong>1</strong> Vaga</div>
+    </div>
+    <div class="property-price">R$ 1.190.000,00</div>
+    <div class="property-code">Codigo: V519</div>
+    <div class="property-actions">
+      <a href="v519-casa-a-venda-com-3-dormitorios-no-carianos-em-florianopolis.html" class="btn-details">Ver Detalhes</a>
+      <a href="https://wa.me/5548999600601?text=Tenho%20interesse%20no%20Apartamento%20no%20Carianos%20-%20C%C3%B3digo%3A%20V519" class="btn-whats" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
+      <button type="button" class="btn-icon btn-compartilhar" data-share-url="https://www.flaviacapaciacorretora.com/v519-casa-a-venda-com-3-dormitorios-no-carianos-em-florianopolis.html" data-share-title="Casa à venda com 3 dormitórios no Carianos em Florianópolis" aria-label="Compartilhar" title="Compartilhar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
+      </button>
+      <button type="button" class="btn-icon btn-favorito" data-codigo="V519" aria-label="Favoritar" title="Salvar nos favoritos">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+      </button>
+    </div>
+  </div>
+</article>
+<article class="property-card" data-bairro="Saco dos Limões" data-cidade="Florianópolis" data-codigo="v465" data-negocio="venda" data-preco="1690000" data-quartos="2" data-tipo="Apartamento" id="card-v465">
+<span class="property-tag">Novo</span>
+<img alt="Apartamento Saco dos Limões" class="property-image" decoding="async" height="230" loading="lazy" src="img/v465/sala.jpeg" width="400"/>
+<div class="property-details">
+<div class="property-type">Apartamento</div>
+<h3 class="property-title">Apartamento no Saco dos Limões</h3>
+<div class="property-location">Sul da Ilha - Florianópolis/SC</div>
+<div class="property-features">
+<div class="feature-item"><strong>2</strong> Quartos</div>
+<div class="feature-item"><strong>2</strong> Suítes</div>
+<div class="feature-item"><strong>1</strong> Vaga</div>
+</div>
+<div class="property-price">R$ 1.690.000,00</div>
+<div class="property-code">Código: V465</div>
+<div class="property-actions">
+<a class="btn-details" href="v465-apartamento-venda-02-suites-sacada-saco-dos-limoes-em-florianopolis.html">Ver Detalhes</a>
+<a aria-label="WhatsApp" class="btn-whats" href="https://wa.me/5548999600601?text=Tenho%20interesse%20no%20apartamento%20no%20Saco%20dos%20Lim%C3%B5es%20-%20C%C3%B3digo%3A%20V465" rel="noopener" target="_blank">WhatsApp</a>
+<button aria-label="Compartilhar" class="btn-icon btn-compartilhar" data-share-title="Apartamento no Saco dos Limões" data-share-url="https://www.flaviacapaciacorretora.com/v465-apartamento-venda-02-suites-sacada-saco-dos-limoes-em-florianopolis.html" title="Compartilhar" type="button"><svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"></line><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"></line></svg></button>
+<button aria-label="Favoritar" class="btn-icon btn-favorito" data-codigo="v465" title="Salvar nos favoritos" type="button"><svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></button>
+</div>
+</div>
+</article></div>
+</section>
+
 <!-- Catálogo completo: só na busca -->
 <div class="properties-grid" id="grid-catalogo" aria-label="Catálogo completo para filtros">
 <article data-catalog-search-only="true" data-negocio="venda" id="card-V508" class="property-card" data-cidade="Florianópolis" data-bairro="Balneário do Estreito" data-quartos="3" data-preco="2790000" data-codigo="V508">
@@ -2805,14 +2714,13 @@ document.addEventListener('DOMContentLoaded', function () {
   }
   setTimeout(tickType, 500);
 
-  /* Carrossel só em grids de property-card — NÃO mexe em lançamentos/blog */
+  /* ===== Carrosséis nas grids de cards ===== */
   function enhanceCarousels() {
-    const grids = document.querySelectorAll('#grid-destaques, .bairro-strip .properties-grid');
+    const grids = document.querySelectorAll(
+      '#grid-destaques, .bairro-strip .properties-grid, #grid-catalogo'
+    );
     grids.forEach(function (grid) {
       if (grid.closest('.carousel-wrap')) return;
-      if (grid.closest('.lancamentos-section') || grid.closest('.blog-section')) return;
-      if (!grid.querySelector('.property-card')) return;
-
       const wrap = document.createElement('div');
       wrap.className = 'carousel-wrap';
       grid.parentNode.insertBefore(wrap, grid);
@@ -2822,13 +2730,13 @@ document.addEventListener('DOMContentLoaded', function () {
       prev.type = 'button';
       prev.className = 'carousel-btn prev';
       prev.setAttribute('aria-label', 'Anterior');
-      prev.textContent = '‹';
+      prev.innerHTML = '‹';
 
       const next = document.createElement('button');
       next.type = 'button';
       next.className = 'carousel-btn next';
       next.setAttribute('aria-label', 'Próximo');
-      next.textContent = '›';
+      next.innerHTML = '›';
 
       wrap.appendChild(prev);
       wrap.appendChild(next);
