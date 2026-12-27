@@ -145,8 +145,14 @@
     }
     .gallery img { width: 100%; height: 170px; object-fit: cover; transition: transform .25s; }
     .gallery button:hover img { transform: scale(1.04); }
-    .video-frame { width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 12px; }
-    .video-frame iframe { width: 100%; height: 100%; border: 0; }
+    .video-poster { display: block; position: relative; overflow: hidden; border-radius: 12px; }
+    .video-poster img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+    .video-play {
+      position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+      display: grid; place-items: center; width: 72px; height: 72px;
+      border: 1px solid rgba(255,255,255,.85); border-radius: 50%;
+      background: rgba(0,0,0,.72); color: #fff; font-size: 2rem;
+    }
 
     /* ===== Kit assistente ===== */
     .kit-head {
@@ -325,9 +331,10 @@
 
     <section class="section" id="video-imovel">
       <h2>Vídeo do imóvel</h2>
-      <div class="video-frame">
-        <iframe src="https://www.youtube.com/embed/IL8DQ2ozk3Y" title="Vídeo do imóvel" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-      </div>
+      <a class="video-poster" href="https://youtu.be/IL8DQ2ozk3Y" target="_blank" rel="noopener noreferrer" aria-label="Assistir ao vídeo do imóvel no YouTube">
+        <img src="/img/v521/video-capa-v521.jpg" alt="Studio no Campeche por R$ 320 mil, a 900 metros da praia" loading="lazy" />
+        <span class="video-play" aria-hidden="true">▶</span>
+      </a>
     </section>
 
     <!-- ========== KIT DE PERGUNTAS (assistente) ========== -->
